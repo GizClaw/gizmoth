@@ -136,8 +136,6 @@ jobs:
         Closing Issues are optional; check Issue linkage and plan conformance when present.
       pull_request_number: ${{ inputs.pull_request_number }}
       dispatch_source_run_id: ${{ inputs.dispatch_source_run_id }}
-    secrets:
-      OPENAI_API_KEY: ${{ secrets.OPENAI_API_KEY }}
 
   resolve_linked_prs:
     if: github.event_name == 'issues'
@@ -215,5 +213,3 @@ jobs:
         Require valid PR metadata, validation evidence, and no actionable findings.
         Closing Issues are optional; check Issue linkage and plan conformance when present.
       pull_request_number: ${{ matrix.pull_request_number }}
-    secrets:
-      OPENAI_API_KEY: ${{ secrets.OPENAI_API_KEY }}
